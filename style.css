@@ -1,0 +1,182 @@
+:root {
+  --bg: #0e0e10;
+  --card: #151518;
+  --text: #e5e5e5;
+  --accent1: #00b3ff;
+  --accent2: #ff3cac;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, var(--bg), #1b1b1f);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 85%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+header {
+  text-align: center;
+  padding: 5rem 1rem 3rem;
+}
+
+h1.glow {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(0, 179, 255, 0.4);
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 20px var(--accent1); }
+  to { text-shadow: 0 0 25px var(--accent2); }
+}
+
+.subtitle {
+  color: #bbb;
+  margin-top: 0.5rem;
+  font-weight: 400;
+}
+
+.links {
+  margin-top: 1rem;
+}
+
+.links a {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.5rem 1.2rem;
+  color: var(--text);
+  border: 1px solid var(--accent1);
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.links a:hover {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: #fff;
+  box-shadow: 0 0 15px var(--accent1);
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p, li {
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+/* Skill Cards */
+.skill-card {
+  background: var(--card);
+  border-radius: 10px;
+  text-align: center;
+  padding: 1rem;
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent1);
+  box-shadow: 0 0 12px rgba(0,179,255,0.2);
+}
+
+/* Soft Skills */
+.soft-grid {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+}
+
+.skill-tag {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  border-radius: 30px;
+  text-align: center;
+  padding: 0.6rem;
+  font-weight: 500;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.skill-tag:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 60, 172, 0.3);
+}
+
+/* Projects */
+.project {
+  background: var(--card);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  transition: all 0.3s;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(255, 60, 172, 0.25);
+}
+
+/* Honours */
+.award-card {
+  background: var(--card);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.3s;
+}
+
+.award-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(0, 179, 255, 0.3);
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: #888;
+  font-size: 0.85rem;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 1.2rem;
+}
+
+@media (max-width: 700px) {
+  h1.glow { font-size: 2.2rem; }
+  .grid { grid-template-columns: 1fr 1fr; }
+}
